@@ -10,7 +10,7 @@ excerpt_separator: <!--more-->
 
 The [Serial Notes](https://www.mobilehackinglab.com/course/lab-serial-notes) lab provides an opportunity to explore and gain insights into data deserialization processes within iOS applications, showcasing how vulnerabilities in these processes can potentially lead to Remote Code Execution (RCE). <!--more--> Let's delve into the steps leading up to achieving command execution (RCE) systematically.
 
-### Introdução
+### Introduction
 
 When we first launch the Serial Notes application, we see a simple text editor for markdown files. The app offers functionalities like deleting notes, opening notes, and saving notes. Given the ability to save and open files, we start by investigating how these operations are handled behind the scenes.
 

@@ -2,8 +2,6 @@
 layout: search
 title: Search
 permalink: /search/
-subtitle: "What are you looking for?"
-feature-img: "assets/img/pages/search.jpg"
-icon: "fa-search"
-order: 5
+extra_css: /assets/css/profile.css
+body_class: portfolio-site
 ---

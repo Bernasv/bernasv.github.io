@@ -1,0 +1,33 @@
+---
+layout: default
+---
+
+<main class="blog-index-page">
+  <header class="blog-index-intro">
+    <div class="blog-title-row"><h1>Blog</h1><a href="{{ '/search/' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-search" aria-hidden="true"></i><span>Search</span></a></div>
+    <p>Ideas, articles and notes.</p>
+  </header>
+
+  <div class="blog-index-list">
+    {% assign blog_posts = site.posts | slice: page.blog_offset, 5 %}
+    {% for post in blog_posts %}
+    <article class="blog-card">
+      <div>
+        <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+        <div class="blog-meta-row">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time>
+          {% if post.tags %}<ul class="blog-tag-list" aria-label="Tags">{% for tag in post.tags %}<li>{{ tag }}</li>{% endfor %}</ul>{% endif %}
+        </div>
+        {% if post.excerpt %}<p>{{ post.excerpt | strip_html | strip_newlines | truncate: 220 }}</p>{% endif %}
+        <a class="blog-read-more" href="{{ post.url | relative_url }}">Read more</a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+
+  <nav class="blog-pagination" aria-label="Blog pagination">
+    {% if page.previous_page %}<a href="{{ page.previous_page | relative_url }}">Previous</a>{% else %}<span></span>{% endif %}
+    <span>Page {{ page.blog_page }} of {{ page.blog_total }}</span>
+    {% if page.next_page %}<a href="{{ page.next_page | relative_url }}">Next</a>{% else %}<span></span>{% endif %}
+  </nav>
+</main>

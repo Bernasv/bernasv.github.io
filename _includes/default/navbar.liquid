@@ -2,13 +2,9 @@
 
     <!-- Logo and title -->
 	<div class="branding">
-        {% if site.avatar %}
-		<a href="{{ '/' | relative_url }}">
-			<img alt="logo img" class="avatar" src="{{ site.avatar | relative_url }}" loading="lazy"/>
-		</a>
-        {% endif %}
-        <a class="site-title" aria-label="{{ site.title }}" href="{{ '/' | relative_url }}">
-        {{ site.title }}
+		<a class="brand-lockup" aria-label="{{ site.title }}" href="{{ '/' | relative_url }}">
+			<img alt="Bernasv" class="brand-image brand-image-light" src="{{ '/assets/img/brand-header-white.png' | relative_url }}" loading="eager"/>
+			<img alt="" class="brand-image brand-image-dark" src="{{ '/assets/img/brand-header-final.png' | relative_url }}" loading="eager"/>
 		</a>
 	</div>
 
@@ -20,24 +16,10 @@
 
     <!-- Menu -->
     <ul class="hide">
-        {% assign name_page = "" %}
-
-        {% for page in site.pages %}
-            {% unless page.title == null or page.hide or name_page contains page.title %}
-            <li class="separator"> | </li>
-            <li>
-                <a class="clear" aria-label="{{ page.title }}" title="{{ page.title }}" href="{{ page.url | relative_url }}">
-                    {% if page.icon %} <i class="fas {{ page.icon }}" aria-hidden="true"></i>
-                    {% else %} {{ page.title }} {% endif%}
-                </a>
-            </li>
-            {% endunless %}
-            {% assign name_page = page.title | append: name_page %}
-        {% endfor %}
-
+        <li><a class="clear" aria-label="Blog" href="{{ '/blog/' | relative_url }}">Blog</a></li>
         {% if site.color_theme == 'auto' %}
         <li class="separator"> | </li>
-        <li><a id="theme-toggle" title="{{ page.title }} " aria-label="{{ page.title }}" onclick="themeToggle()"></a></li>
+        <li><a id="theme-toggle" title="Change colour theme" aria-label="Change colour theme" onclick="themeToggle()"><i class="fas fa-adjust" aria-hidden="true"></i></a></li>
         {% endif %}
     </ul>
 

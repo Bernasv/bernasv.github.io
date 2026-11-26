@@ -1,18 +1,20 @@
-{% if site.data.social.rss or site.theme_settings.rss %}
+{% assign mail_id = site.data.icons.mail %}
+{% if mail_id %}
+{% assign mail_data = site.data.icons_builder.mail %}
 <li>
-    <a feed.xml href="{{ site.data.social.feed.path | default: 'feed.xml' | relative_url }}"
-       title="{{ site.data.language.str_rss_follow | default: 'Follow RSS feed' }}"
-       target="_blank">
+    <a href="{{ mail_data.pre | append: mail_id | append: mail_data.pos }}"
+       title="{{ site.data.language.str_email | default: 'Email' }}"
+       rel="noopener">
         <span class="fa-stack fa-lg">
             <i class="fas fa-circle fa-stack-2x"></i>
-            <i class="fas fa-rss fa-stack-1x fa-inverse"></i>
+            <i class="{{ mail_data.icon }} fa-stack-1x fa-inverse"></i>
         </span>
     </a>
 </li>
 {% endif %}
 
 {% for footer in site.data.icons %}
-    {% unless footer[1] == nil %}
+    {% unless footer[1] == nil or footer[0] == 'mail' %}
         {% assign brand = footer[0] %}
         {% assign id = footer[1] %}
         {% assign data = site.data.icons_builder[brand] %}
@@ -34,3 +36,16 @@
         </li>
     {% endunless %}
 {% endfor %}
+
+{% if site.data.social.rss or site.theme_settings.rss %}
+<li>
+    <a feed.xml href="{{ site.data.social.feed.path | default: 'feed.xml' | relative_url }}"
+       title="{{ site.data.language.str_rss_follow | default: 'Follow RSS feed' }}"
+       target="_blank">
+        <span class="fa-stack fa-lg">
+            <i class="fas fa-circle fa-stack-2x"></i>
+            <i class="fas fa-rss fa-stack-1x fa-inverse"></i>
+        </span>
+    </a>
+</li>
+{% endif %}

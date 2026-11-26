@@ -4,17 +4,16 @@ url: "https://bernasv.github.io"
 
 # THEME-SPECIFIC CONFIGURATION
 title: Bernasv                                    # site's title
-description: "Bernasv Blog"      # used by search engines
-avatar: assets/img/logo.png                         # Empty for no avatar in navbar
-favicon: assets/favicon.ico                             # Icon displayed in the tab
+description: "Bernardo Valente - penetration tester, mobile security specialist and security researcher" # used by search engines
+avatar: assets/img/logo-transparent.png
+favicon: assets/img/logo-transparent.png                 # Icon displayed in the tab
 
 # Header and footer text
-header_text: Bernasv Blog  # Change Blog header text
+header_text: Security research and write-ups
 header_feature_image: assets/img/pages/index.jpg
 header_feature_image_responsive: true
 
-footer_text: >
-  Powered by <a href="https://jekyllrb.com/">Jekyll</a> based on <a href="https://github.com/sylhare/Type-on-Strap" target="_blank">Type on Strap</a>
+footer_text: Bernardo Valente - Cybersecurity Professional
 # Blog
 excerpt: true                                           # Or "truncate" (first 250 characters), "false" to disable
 post_navigation: true
@@ -27,7 +26,7 @@ katex: true                                             # Enable if using math m
 mermaid: default                                        # Enable mermaid-js for diagrams, use theme: base, forest, dark, default, neutral
 google_analytics: G-QS5TKTGQT3                          # Tracking ID, e.g. "UA-000000-01"
 cookie_consent: false                                   # To respect the usage of cookies
-color_theme: auto                                       # auto, dark or light
+color_theme: auto                                      # auto, dark or light
 
 # Comments
 comments:
@@ -38,8 +37,6 @@ comments:
     issue-term:                                         # Issue term (e.g. "comment" consider issues with this word in the title as comments)
 
 # PAGINATION
-paginate: 5
-paginate_path: "/blog/page:num"
 
 # PORTFOLIO
 collections:
@@ -55,3 +52,6 @@ exclude: [".jekyll-cache", ".jekyll-metadata", ".idea", "vendor/*", "assets/node
 
 # theme: type-on-strap                                  # if using the theme as a jekyll theme gem
 remote_theme: sylhare/Type-on-Strap                     # If using as a remote_theme in github
+
+
+

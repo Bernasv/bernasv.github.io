@@ -1,3 +1,121 @@
 ---
-layout: home
+layout: default
+title: Bernardo Valente
+extra_css: /assets/css/profile.css
+body_class: portfolio-site
 ---
+
+<main class="profile-page">
+  <header class="profile-header">
+      <div class="profile-header-copy">
+        <h1>Bernardo Valente</h1>
+        <p class="profile-role">Cybersecurity Professional</p>
+        <p>
+          I specialise in mobile application security, Android malware analysis, reverse engineering, OSINT and physical security assessments.
+          My background combines offensive security with several years of software development and security tooling.
+        </p>
+      </div>
+  </header>
+
+  <section>
+    <h2>Professional experience</h2>
+    <article class="entry">
+      <div class="entry-date">2026 — Present</div>
+      <div>
+        <h3>Penetration Tester <span>· Layer8</span></h3>
+        <ul>
+          <li>Lead mobile security engagements and related technical delivery.</li>
+          <li>Perform mobile, web, system, application and network penetration tests.</li>
+          <li>Perform source code review, OSINT, social engineering and phishing assessments.</li>
+          <li>Develop internal tools and testing infrastructure, including mobile capabilities.</li>
+          <li>Create CTF challenges, vulnerability reports and present findings to clients.</li>
+          <li>Coach new team members.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="entry">
+      <div class="entry-date">2024 — 2025</div>
+      <div>
+        <h3>Android Malware Analyst &amp; Reverse Engineer <span>· Cognizant</span></h3>
+        <ul>
+          <li>Protected millions of users by identifying and disrupting malicious Android applications at scale.</li>
+          <li>Performed static and dynamic analysis of Android applications to identify malicious behaviour.</li>
+          <li>Developed automation frameworks and detection rules for malware variants and new samples.</li>
+          <li>Researched emerging threats and collaborated with security teams on ecosystem defences.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="entry">
+      <div class="entry-date">2022 — 2024</div>
+      <div>
+        <h3>Penetration Tester <span>· Devoteam Cyber Trust</span></h3>
+        <p>Delivered network, web, system, application and mobile penetration tests, source code reviews, phishing and OSINT assessments. Developed security tooling, created vulnerability reports and presented findings to clients.</p>
+      </div>
+    </article>
+    <article class="entry">
+      <div class="entry-date">2020 — 2022</div>
+      <div>
+        <h3>Software Developer <span>· Isicom</span></h3>
+        <p>Developed ERP/CRM, Android, WPF and real-time web applications, managed development and production environments, and built automation scripts.</p>
+      </div>
+    </article>
+    <article class="entry">
+      <div class="entry-date">2019 — 2020</div>
+      <div>
+        <h3>Software Developer <span>· Case21</span></h3>
+        <p>Developed sales, invoicing and retail POS software, maintained databases and mentored trainees.</p>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <h2>Security work</h2>
+    <article class="entry">
+      <div class="entry-date">2024 — Present</div>
+      <div>
+        <h3>Capture the Flag Machine Creator</h3>
+        <p>Create vulnerable machines for OffSec's User-Generated Content program.</p>
+      </div>
+    </article>
+    <article class="entry">
+      <div class="entry-date">2018 — 2020</div>
+      <div>
+        <h3>xSTF Team Member</h3>
+        <p>Competed with the University of Porto team, specialising in reverse engineering and web challenges.</p>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <ul class="simple-list">
+      <li>Certified Mobile Pentester (CMPen) — iOS</li>
+      <li>Certified Mobile Pentester (CMPen) — Android</li>
+      <li>Certified Professional Penetration Tester (eCPPTv2)</li>
+      <li>Web Application Penetration Tester eXtreme (eWPTXv2)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <article class="entry">
+      <div class="entry-date">2017 — 2020</div>
+      <div>
+        <h3>BSc in Computer Engineering</h3>
+        <p>Universidade de Leiria e Oeste · Information Systems</p>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title-row">
+      <h2>Recent blog posts</h2>
+      <a href="{{ '/blog/' | relative_url }}">All posts</a>
+    </div>
+    <ul class="simple-list posts-list">
+      {% for post in site.posts limit: 5 %}
+      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time></li>
+      {% endfor %}
+    </ul>
+  </section>
+</main>

@@ -6,7 +6,7 @@
 -->
 <html lang="en">
   {% include default/head.liquid %}
-  <body>
+  <body{% if page.body_class or page.layout == 'post' %} class="{% if page.layout == 'post' %}portfolio-site{% endif %}{% if page.body_class %}{% if page.layout == 'post' %} {% endif %}{{ page.body_class }}{% endif %}"{% endif %}>
     {% include default/navbar.liquid %}
     <div class="content">
       {{ content }}
