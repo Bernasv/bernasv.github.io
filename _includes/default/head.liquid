@@ -6,7 +6,7 @@
     {% if site.color_theme == 'auto' %}
     <script>
         const isAutoTheme = true;
-        document.documentElement.setAttribute('data-theme', sessionStorage.getItem('theme'))
+        document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark')
     </script>
     {% else %}
     <script>
